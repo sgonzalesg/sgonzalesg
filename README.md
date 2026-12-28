@@ -1,7 +1,7 @@
 <h3 align="center"> Hi, I'm Stefano Gonzales</h1>
 <h4 align="center"> Graduate in Physics from the National University of Engineering (UNI), specializing in data science, automation with artificial intelligence, and backend development. Possesses a solid foundation in mathematical modeling, numerical methods, and data optimization. Proven experience in implementing AI architectures (MCP servers and LLM models) and ERP/CRM enterprise systems, focused on delivering highly efficient technological solutions.</h4>
 
-- 🌱 I’m currently learning **Deeplearning and PySpark**
+- 🌱 I’m currently learning **Deep learning and PySpark**
 
 - 📫 How to reach me **stgonzalesg@gmail.com**
 
